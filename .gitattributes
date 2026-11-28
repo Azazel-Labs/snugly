@@ -1,0 +1,2 @@
+# Shell scripts keep LF line endings in every checkout, whatever core.autocrlf says: bash can't run them with CRLF.
+*.sh text eol=lf

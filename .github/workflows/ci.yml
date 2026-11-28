@@ -1,6 +1,7 @@
 # CI for snugly. On a push to main, once every check passes, the release job publishes the
 # version in Cargo.toml to crates.io and labels it with a `vX.Y.Z` tag and GitHub release, if
-# that tag doesn't exist yet. To release: bump `version` in Cargo.toml and merge to main.
+# that tag doesn't exist yet. To release: raise the version with scripts/bump.sh
+# patch|minor|major|X.Y.Z (Cargo.toml and Cargo.lock) and merge to main.
 # Release notes are generated from the commits and PRs since the previous tag.
 name: CI
 
