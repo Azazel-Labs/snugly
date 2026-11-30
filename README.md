@@ -1,4 +1,16 @@
+<div align="center">
+
 # snugly
+
+[![CI](https://github.com/Azazel-Labs/snugly/actions/workflows/ci.yml/badge.svg)](https://github.com/Azazel-Labs/snugly/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/Azazel-Labs/snugly)](https://github.com/Azazel-Labs/snugly/releases/latest)
+[![crates.io](https://img.shields.io/crates/v/snugly.svg)](https://crates.io/crates/snugly)
+[![docs.rs](https://img.shields.io/docsrs/snugly)](https://docs.rs/snugly)
+[![Rust 1.88+](https://img.shields.io/badge/rust-1.88%2B-orange?logo=rust)](https://www.rust-lang.org)
+[![License: MIT-0](https://img.shields.io/badge/license-MIT--0-blue)](LICENSE)
+[![Discord](https://img.shields.io/badge/discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/zf9ncS4EW)
+
+</div>
 
 ![snugly: irregular shapes packed into an atlas by snugly](https://raw.githubusercontent.com/Azazel-Labs/snugly/main/assets/hero.png)
 
